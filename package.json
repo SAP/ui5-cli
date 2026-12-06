@@ -143,7 +143,7 @@
 		"eslint-plugin-jsdoc": "^65.5.0",
 		"esmock": "^2.8.0",
 		"execa": "^9.6.1",
-		"globals": "^17.14.0",
+		"globals": "^17.15.0",
 		"jsdoc": "^4.0.5",
 		"knip": "^6.46.1",
 		"licensee": "^12.0.2",
