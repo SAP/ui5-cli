@@ -152,6 +152,6 @@
 		"rimraf": "^6.1.5",
 		"sinon": "^22.1.0",
 		"strip-ansi": "^8.0.0",
-		"testdouble": "^4.0.0"
+		"testdouble": "^4.1.0"
 	}
 }
